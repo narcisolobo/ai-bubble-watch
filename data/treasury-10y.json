@@ -2992,7 +2992,8 @@
   ],
   "lastSuccessAt": "2026-12-31T18:48:01.086Z",
   "lastAttempt": {
-    "at": "2026-12-31T18:48:01.086Z",
-    "ok": true
+    "at": "2027-01-01T18:52:59.122Z",
+    "ok": false,
+    "error": "Treasury 2027 CSV: HTTP 404"
   }
 }
